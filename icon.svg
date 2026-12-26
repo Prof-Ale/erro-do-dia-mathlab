@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b1f4b"/>
+  <rect x="76" y="116" width="360" height="280" rx="36" fill="#ffffff"/>
+  <text x="256" y="252" font-family="Arial, sans-serif" font-size="104" font-weight="bold" fill="#0b1f4b" text-anchor="middle">-3-5</text>
+  <rect x="156" y="292" width="200" height="26" rx="13" fill="#ffd23f"/>
+  <text x="256" y="376" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#b3261e" text-anchor="middle">✗ = 2</text>
+</svg>
